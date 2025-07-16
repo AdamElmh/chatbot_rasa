@@ -1,0 +1,248 @@
+version: "3.1"
+nlu:
+- intent: get_active_agents
+  examples: |
+    - Who are the active agents?
+    - List active agents
+    - Show me all agents who are currently working
+    - Which agents are on duty right now?
+    - Give me a list of all enabled agents
+    - Who is working now?
+    - Active agents please
+    - Can you show me which agents are active?
+    - Tell me who is on shift
+    - Show all running agents
+    - Which security agents are available?
+    - Who is currently on patrol?
+    - I want to know who is on duty
+    - Provide active agent list
+    - Who is currently working?
+    - List agents that are active
+    - Which agents are operational?
+    - Who is present on the field?
+    - Give me the current agents on shift
+    - Which agents are online?
+    - Who are the agents working now?
+
+- intent: get_inactive_agents
+  examples: |
+    - Who are the inactive agents?
+    - List inactive agents
+    - Show me all agents who are currently not working
+    - Which agents are off duty right now?
+    - Give me a list of all disabled agents
+    - Who is not working now?
+    - Inactive agents please
+    - Can you show me which agents are inactive?
+    - Tell me who is off shift
+    - Show all terminated agents
+    - Which security agents are not available?
+    - Who is currently not on patrol?
+    - I want to know who is off duty
+    - Provide inactive agent list
+    - Who is currently not working?
+    - List agents that are inactive
+    - Which agents are not operational?
+    - Who is absent from the field?
+    - Give me the current agents off shift
+    - Which agents are offline?
+    - Who are the agents not working now?
+    - Who are the deactivated agents?
+    - List all suspended agents
+    - Show agents who have been blocked
+
+- intent: get_active_patrols
+  examples: |
+    - Show active patrols
+    - List all active patrols
+    - Which patrols are currently running?
+    - Show me ongoing patrols
+    - Which patrols are in progress?
+    - Give me the list of patrols that are active
+    - Who is on patrol right now?
+    - Which patrols are operational?
+    - Can you show the active patrols?
+    - What patrols are active at the moment?
+    - Display all ongoing patrols
+    - Provide a list of running patrols
+    - Tell me which patrols are currently happening
+    - What patrols are live?
+    - List ongoing patrol activities
+    - Who is patrolling now?
+    - Are there any active patrols right now?
+    - Active patrols please
+    - Which patrols are working now?
+    - I want to see current patrols
+- intent: get_disabled_patrols
+  examples: |
+    - Show disabled patrols
+    - List all disabled patrols
+    - Which patrols are not running?
+    - Show me canceled patrols
+    - Which patrols are inactive?
+    - Give me the list of patrols that are canceled
+    - What patrols have been terminated?
+    - Are there any inactive patrols right now?
+    - Which patrols are stopped?
+    - Display all canceled patrols
+    - Provide a list of deactivated patrols
+    - Tell me which patrols are not operational
+    - What patrols have been turned off?
+    - List all suspended patrols
+    - Show patrols that are not working now
+    - List the patrols that have ended
+    - Which patrols are no longer active?
+    - Canceled patrols please
+    - I want to see inactive patrols
+    - Which patrols are unavailable now?
+    - Who is not patrolling currently?
+    - Patrols that are not in progress
+
+- intent: get_active_checkpoints
+  examples: |
+    - Show active checkpoints
+    - List all active checkpoints
+    - Which checkpoints are currently active?
+    - Show me the checkpoints in use
+    - What are the current checkpoints?
+    - Display active checkpoints
+    - Give me the list of active checkpoints
+    - Which checkpoints are being used right now?
+    - List ongoing checkpoints
+    - What checkpoints are operational?
+    - Tell me which checkpoints are working now
+    - Are there any checkpoints active right now?
+    - Current active checkpoints please
+    - Checkpoints that are currently enabled
+    - I want to see all active checkpoints
+    - Provide a list of current checkpoints
+    - Show me the operational checkpoints
+    - Which checkpoints are open?
+    - List enabled checkpoints
+    - What checkpoints are functioning now?
+
+- intent: get_disabled_checkpoints
+  examples: |
+    - Show disabled checkpoints
+    - List all disabled checkpoints
+    - Which checkpoints are not active?
+    - Show me the checkpoints that are inactive
+    - What are the checkpoints that have been removed?
+    - Display disabled checkpoints
+    - Give me the list of disabled checkpoints
+    - Which checkpoints are deactivated?
+    - List inactive checkpoints
+    - What checkpoints are currently not working?
+    - Tell me which checkpoints are not in use
+    - Are there any checkpoints disabled right now?
+    - Current disabled checkpoints please
+    - Checkpoints that are currently turned off
+    - I want to see all disabled checkpoints
+    - Provide a list of inactive checkpoints
+    - Show me the checkpoints that are unavailable
+    - Which checkpoints are closed?
+    - List deactivated checkpoints
+    - What checkpoints are blocked now?
+    - Show removed checkpoints
+
+
+- intent: get_buildings
+  examples: |
+    - List all buildings
+    - Show me the buildings
+    - What buildings are there?
+    - Display building information
+    - Give me the list of buildings
+    - Which buildings are available?
+    - I want to see all buildings
+    - Provide a list of the buildings
+    - Show buildings
+    - What are the current buildings?
+    - Tell me about the available buildings
+    - List the buildings
+    - I want the buildings list
+    - Can you show all buildings?
+    - Building information please
+    - What buildings do you have?
+    - Show building names
+    - Give me building details
+    - List available buildings
+    - Display all buildings
+
+
+- intent: get_dashboard
+  examples: |
+    - Show me the dashboard
+    - Display dashboard data
+    - What is on the dashboard?
+    - Give me the dashboard KPIs
+    - Show the security dashboard
+    - I want to see the dashboard
+    - Get dashboard information
+    - What does the dashboard say?
+    - Show current KPIs
+    - Provide the dashboard summary
+    - What are the current KPIs?
+    - Dashboard please
+    - Can you show me the dashboard?
+    - Give me the dashboard overview
+    - Tell me the dashboard data
+    - Show dashboard information
+    - Show me key performance indicators
+    - Show all KPIs
+    - List dashboard metrics
+    - What’s on the dashboard now?
+
+
+- intent: get_groups
+  examples: |
+    - Show me the groups
+    - List all groups
+    - What groups are there?
+    - Display group information
+    - Give me the list of groups
+    - Which groups are available?
+    - I want to see all groups
+    - Provide a list of the groups
+    - Show groups
+    - What are the current groups?
+    - Tell me about the available groups
+    - List the groups
+    - I want the groups list
+    - Can you show all groups?
+    - Group information please
+    - What groups do you have?
+    - Show group names
+    - Give me group details
+    - List available groups
+    - Display all groups
+
+
+- intent: get_preferences
+  examples: |
+    - Show me the preferences
+    - List all preferences
+    - What preferences are set?
+    - Display preferences
+    - Give me the list of preferences
+    - Which preferences are available?
+    - I want to see all preferences
+    - Provide a list of the preferences
+    - Show preferences
+    - What are the current preferences?
+    - Tell me about the available preferences
+    - List the preferences
+    - I want the preferences list
+    - Can you show all preferences?
+    - Preferences information please
+    - What preferences do you have?
+    - Show preference names
+    - Give me preference details
+    - List available preferences
+    - Display all preferences
+    - Get settings
+    - Show settings
+    - List all settings
+    - What are my current settings?
+    - Settings information please
+

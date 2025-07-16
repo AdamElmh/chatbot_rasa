@@ -1,0 +1,15 @@
+version: "3.1"
+
+intents:
+  - get_active_agents
+  - get_inactive_agents
+  - get_active_patrols
+  - get_disabled_patrols
+  - get_active_checkpoints
+  - get_disabled_checkpoints
+  - get_buildings
+  - get_dashboard
+  - get_groups
+  - get_preferences
+
+entities: []
