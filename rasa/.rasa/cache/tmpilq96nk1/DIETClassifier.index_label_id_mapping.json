@@ -1,0 +1,14 @@
+{
+  "0": "get_active_agents",
+  "1": "get_active_checkpoints",
+  "2": "get_active_patrols",
+  "3": "get_agent_info",
+  "4": "get_agents_for_patrol",
+  "5": "get_buildings",
+  "6": "get_dashboard",
+  "7": "get_disabled_checkpoints",
+  "8": "get_disabled_patrols",
+  "9": "get_groups",
+  "10": "get_inactive_agents",
+  "11": "get_preferences"
+}

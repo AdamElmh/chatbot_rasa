@@ -1,0 +1,6 @@
+[
+  {
+    "name": "patrol_name",
+    "pattern": "(\\bTEST2\\b|\\bWork\\ \\-\\ Home\\b|\\bIndoor\\ 3\\b|\\bPatrol\\ 1\\b|\\bIndoor\\ 2\\b|\\bIndoor\\b|\\bRonde\\ test1\\b|\\bDemo\\ patrol\\b|\\bRoute\\ Test\\b|\\btest\\ patrol12\\b|\\bTest\\ switch\\b|\\bTache\\ 1\\b|\\bExample\\ patrol\\b|\\btestDemo\\b|\\bRonde\\ 1\\b|\\bPatrol\\ Check\\b|\\bPatrol\\ point\\b|\\btest\\ omar\\b|\\btestra\\b)"
+  }
+]

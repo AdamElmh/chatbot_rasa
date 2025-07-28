@@ -5,6 +5,13 @@ nlu:
     - Who are the active agents?
     - List active agents
     - Show me all agents who are currently working
+    - Show me all active agents
+    - list all the current agents
+    - list of active agents
+    - list of current agents
+    - Current agents
+    - all active agents
+    - active agents
     - Which agents are on duty right now?
     - Give me a list of all enabled agents
     - Who is working now?
@@ -145,7 +152,6 @@ nlu:
     - What checkpoints are blocked now?
     - Show removed checkpoints
 
-
 - intent: get_buildings
   examples: |
     - List all buildings
@@ -163,7 +169,8 @@ nlu:
     - I want the buildings list
     - Can you show all buildings?
     - Building information please
-    - What buildings do you have?
+    - What buildings do we have?
+    - What are the buildings?
     - Show building names
     - Give me building details
     - List available buildings
@@ -244,5 +251,133 @@ nlu:
     - Show settings
     - List all settings
     - What are my current settings?
-    - Settings information please
+    - Settings information plea
+    
+
+- intent: get_agent_info
+  examples: |
+    - show me agent [Ezz Hamza](agent_name)
+    - show me agent [MOHAMED AGGANE](agent_name)
+    - get info for [Khattabi Abdellah](agent_name)
+    - show agent [Agent Test](agent_name)
+    - details of agent [YEIKD](agent_name)
+    - agent details for [Testtfz Test](agent_name)
+    - find agent [Titwani Nassime](agent_name)
+    - who is [MOUSTAKIM BADER](agent_name)
+    - show details for agent [L773873](agent_name)
+    - tell me about agent [lamyae amrani](agent_name)
+    - display agent [Testtfz Test](agent_name)
+    - agent info for [milestoneuid](agent_name)
+    - information about agent [aniba oussam](agent_name)
+    - show agent profile [Khattabi Abdellah](agent_name)
+    - give me details of agent [MOHAMED AGGANE](agent_name)
+    - find details about agent [lamyae amrani](agent_name)
+    - who is agent [Titwani Nassime](agent_name)
+    - info on [bader](agent_name)
+    - show [Ezz Hamza](agent_name)
+    - agent [Testtfz Test](agent_name)
+- lookup: agent_name
+  examples: |
+    - Ezz Hamza
+    - MOHAMED AGGANE
+    - Khattabi Abdellah
+    - Agent Test
+    - Testtfz Test
+    - Titwani Nassime
+    - MOUSTAKIM BADER
+    - lamyae amrani
+    - aniba oussam
+    - milestoneuid
+    - L773873
+    - YEIKD
+    - bader
+    - oaniba
+    - GE8940
+    - LC312817
+    - DO932
+    - 7763
+
+- intent: get_agents_for_patrol
+  examples: |
+    - Who is assigned to [TEST2](patrol_name)?
+    - Who are agents assigned to [Work - Home](patrol_name)?
+    - Show agents watching patrol [Indoor 3](patrol_name)
+    - List the guards for [Patrol 1](patrol_name)
+    - Which security agents are working on [Indoor 2](patrol_name)?
+    - Give me the roster for [Indoor](patrol_name)
+    - Who’s currently on [Ronde test1](patrol_name)?
+    - Who are the team members for [Demo patrol](patrol_name) patrol?
+    - Who are the team members for [Demo patrol](patrol_name)?
+    - Can I see the guards scheduled for [Route Test](patrol_name)?
+    - Who is covering [test patrol12](patrol_name) right now?
+    - Display the security staff assigned to [Test switch](patrol_name)
+    - Who is on duty for [Tache 1](patrol_name)?
+    - List everyone assigned to [Example patrol](patrol_name)
+    - Show me the personnel for [testDemo](patrol_name)
+    - Which agents have the [Ronde 1](patrol_name) today?
+    - Who is handling [Patrol Check ](patrol_name) this shift?
+    - Give me the list of agents for [Patrol point](patrol_name)
+    - Who's responsible for [test omar](patrol_name)?
+    - Can you show me all the guards for [testra](patrol_name)?
+    - Who is assigned to the patrol [My Custom Patrol](patrol_name)?
+    - Who is assigned to the [My Custom Patrol](patrol_name) patrol?
+    - Show agents assigned to [Some Random Name](patrol_name)
+- intent: get_agent_location
+  examples: |
+    - Where is agent [Ezz Hamza](agent_name)?
+    - Where is agent [Testtest Test](agent_name)?
+    - Where is agent [Agent Test](agent_name)?
+    - Show me the location of [Ezz Hamza](agent_name)
+    - Show me the location of [Testtest Test](agent_name)
+    - Show me the location of [Agent Test](agent_name)
+    - What is the current position of [Ezz Hamza](agent_name)?
+    - What is the current position of [Testtest Test](agent_name)?
+    - What is the current position of [Agent Test](agent_name)?
+    - Where's [Ezz Hamza](agent_name) right now?
+    - Where's [Testtest Test](agent_name) right now?
+    - Where's [Agent Test](agent_name) right now?
+    - Give me the coordinates for [Ezz Hamza](agent_name)
+    - Give me the coordinates for [Testtest Test](agent_name)
+    - Give me the coordinates for [Agent Test](agent_name)
+    - Where is [Ezz Hamza](agent_name) located?
+    - Where is [Testtest Test](agent_name) located?
+    - Where is [Agent Test](agent_name) located?
+    - Can you tell me where [Ezz Hamza](agent_name) is?
+    - Can you tell me where [Testtest Test](agent_name) is?
+    - Can you tell me where [Agent Test](agent_name) is?
+    - I need to know the location of [Ezz Hamza](agent_name)
+    - I need to know the location of [Testtest Test](agent_name)
+    - I need to know the location of [Agent Test](agent_name)
+    - Please show [Ezz Hamza](agent_name)'s location
+    - Please show [Testtest Test](agent_name)'s location
+    - Please show [Agent Test](agent_name)'s location
+    - Locate [Ezz Hamza](agent_name) for me
+    - Locate [Testtest Test](agent_name) for me
+    - Locate [Agent Test](agent_name) for me
+
+
+
+
+
+- lookup: patrol_name
+  examples: |
+    - TEST2
+    - Work - Home
+    - Indoor 3
+    - Patrol 1
+    - Indoor 2
+    - Indoor
+    - Ronde test1
+    - Demo patrol
+    - Route Test
+    - test patrol12
+    - Test switch
+    - Tache 1
+    - Example patrol
+    - testDemo
+    - Ronde 1
+    - Patrol Check 
+    - Patrol point
+    - test omar
+    - testra
 

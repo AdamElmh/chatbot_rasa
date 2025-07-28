@@ -3,23 +3,17 @@ from typing import List, Dict, Any, Optional
 from datetime import datetime
 
 
-class Location(BaseModel):
+class Location(BaseModel):  # Is also /devices/last-locations end points data model
     urn: Optional[str] = ""
-    latitude: Optional[int] = 0
-    longitude: Optional[int] = 0
-    elevation: Optional[int] = 0
-    altitude: Optional[int] = 0
-    accuracy: Optional[int] = 0
-    time: Optional[datetime] = None
-    metas: Optional[Dict[str, Any]] = {}
+    latitude: Optional[float] = 0.0
+    longitude: Optional[float] = 0.0
+    elevation: Optional[float] = 0.0
+    altitude: Optional[float] = 0.0
+    accuracy: Optional[float] = 0.0
+    time: Optional[datetime] = ""
+    metas: Optional[dict[str, Any]] = {}
     subject: Optional[str] = ""
     source: Optional[str] = ""
-
-
-class User(BaseModel):
-    urn: Optional[str] = ""
-    firstName: Optional[str] = ""
-    lastName: Optional[str] = ""
 
 
 class Profile(BaseModel):
@@ -27,13 +21,21 @@ class Profile(BaseModel):
     name: Optional[str] = ""
 
 
+class User(BaseModel):
+    urn: Optional[str] = ""
+    userName: Optional[str] = ""
+    firstName: Optional[str] = ""
+    lastName: Optional[str] = ""
+    profile: Optional[Profile] = None
+
+
 class Vehicle(BaseModel):
-    licencePlate: Optional[str] = ""
+    licensePlate: Optional[str] = ""
     label: Optional[str] = ""
     rfid: Optional[str] = ""
 
 
-class RealTimeLocation(BaseModel):
+class RealTimeLocations(BaseModel):
     location: Optional[Location] = None
     user: Optional[User] = None
     vehicle: Optional[Vehicle] = None
